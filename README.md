@@ -1,6 +1,6 @@
 # Week 05 Day 25 AM - EDA Assignment
 ### PG Diploma · AI-ML & Agentic AI Engineering · IIT Gandhinagar
-Gitlink: https://github.com/shubhamrangdal2001-hash/Assignment_Day25AM.git
+Gitlink: https://github.com/SudhanshuBiswas01/Day25_.git
 ## Overview
 This assignment covers Exploratory Data Analysis (EDA) using Pandas on a Titanic-style dataset (600 rows).
 
